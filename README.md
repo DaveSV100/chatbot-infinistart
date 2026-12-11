@@ -52,6 +52,19 @@ el notebook principal (el repositorio ya incluye sus resultados).
 | 105 mensajes nuevos tipo chat | Respuestas automáticas correctas | 94.8% (versión 1: 72.2%) |
 | 105 mensajes nuevos tipo chat | Mensajes fuera de tema que pasan a una persona | 86.7% (versión 1: 60.0%) |
 
+Comparación con RoBERTuito (mismos datos y pruebas; detalle en `resultados_transformer.json`):
+
+| Métrica | Clásico (TF-IDF + regresión logística) | RoBERTuito |
+|---|---|---|
+| Exactitud / F1 macro en prueba | 0.931 / 0.827 | 0.960 / 0.912 |
+| F1 de las 13 intenciones de InfiniStart | 0.652 | 0.833 |
+| Chat: respuestas automáticas correctas | 94.8% | 95.9% |
+| Chat: mensajes fuera de tema que pasan a una persona | 86.7% | 100% |
+| Tamaño / milisegundos por mensaje (CPU) | 2.9 MB / 2.1 ms | ~435 MB / 110 ms |
+
+RoBERTuito entiende mejor, pero con mensajes tipo chat solo mejoró 1.1 puntos (la regla pedía al menos 3),
+así que el modelo que usa el bot es el clásico.
+
 ## Estructura
 
 ```
@@ -67,7 +80,8 @@ data/
   prueba_chat.csv             105 mensajes para la prueba final
 figs/                         gráficas que genera el notebook
 modelo/modelo_intenciones.joblib   modelo entrenado + umbral
-resultados.json               todas las métricas que se citan en el reporte
+resultados.json               métricas del método clásico
+resultados_transformer.json   métricas de RoBERTuito y la comparación
 ```
 
 ## Demo permanente en Hugging Face Spaces (clásico vs. RoBERTuito)
@@ -81,7 +95,6 @@ resultados.json               todas las métricas que se citan en el reporte
 4. Si tu modelo está en otro repositorio, en *Settings → Variables* agrega `MODELO_ROBERTUITO` con su nombre.
 
 Si RoBERTuito no se puede cargar, la demo sigue funcionando solo con el método clásico.
-Guía para terminar la Etapa 2 (en español, con el código completo): `GUIA_ETAPA2.md`. Guía general en inglés: `GUIA_PASO_A_PASO.md`.
 
 ## Datos y licencia
 

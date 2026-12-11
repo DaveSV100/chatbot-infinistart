@@ -1,0 +1,235 @@
+{
+  "modelo_base": "pysentimiento/robertuito-base-uncased",
+  "dispositivo_entrenamiento": "cuda",
+  "config": {
+    "max_len": 64,
+    "lote": 32,
+    "lr": 3e-05,
+    "epocas": 3
+  },
+  "historial": [
+    {
+      "epoca": 1,
+      "perdida": 1.9673,
+      "f1_val": 0.8173
+    },
+    {
+      "epoca": 2,
+      "perdida": 0.3205,
+      "f1_val": 0.8706
+    },
+    {
+      "epoca": 3,
+      "perdida": 0.0886,
+      "f1_val": 0.8772
+    }
+  ],
+  "seg_entrenamiento": 166.6,
+  "parametros_millones": 108.8,
+  "validacion": {
+    "accuracy": 0.9559,
+    "precision_macro": 0.8971,
+    "recall_macro": 0.8827,
+    "f1_macro": 0.8772,
+    "mejor_epoca": 3
+  },
+  "test": {
+    "accuracy": 0.9601,
+    "precision_macro": 0.914,
+    "recall_macro": 0.915,
+    "f1_macro": 0.9119,
+    "auc_macro": 0.9988,
+    "auc_micro": 0.9994,
+    "f1_propias": 0.8328,
+    "f1_fuera_de_alcance": 0.701,
+    "errores_total": 99,
+    "pares_error": [
+      [
+        "fuera_de_alcance",
+        "contratar_plan",
+        7,
+        "oiga quiero vender mi terreno"
+      ],
+      [
+        "complaint",
+        "contact_customer_service",
+        6,
+        "buenas tardes estoy muy molesto con el servicio"
+      ],
+      [
+        "check_refund_policy",
+        "get_refund",
+        6,
+        "¿Tengo derecho a un reembolso?"
+      ],
+      [
+        "fuera_de_alcance",
+        "saludo",
+        6,
+        "buenas tardes hola amor"
+      ],
+      [
+        "administrar_suscripcion",
+        "check_cancellation_fee",
+        6,
+        "buenas hasta cuándo tengo que cancelar para que no me cobren"
+      ],
+      [
+        "registration_problems",
+        "create_account",
+        6,
+        "Tengo una pregunta sobre la apertura de perfiles de usuarios"
+      ]
+    ]
+  },
+  "chat": {
+    "umbral": 0.7,
+    "acc_intencion_dentro": 0.9,
+    "pct_dentro_respondidos": 81.1,
+    "acc_respondidos": 0.9589,
+    "pct_fuera_a_asesor": 100.0,
+    "respuestas_incorrectas": 3,
+    "costo": 17,
+    "fallos": [
+      [
+        "como subo mi plan desde la app",
+        "contratar_plan",
+        "ayuda_app",
+        0.68,
+        true
+      ],
+      [
+        "cuanto cobran por hacer un sistema",
+        "diagnostico_gratis",
+        "servicios",
+        0.83,
+        false
+      ],
+      [
+        "muchas gracias, que tenga buen dia",
+        "agradecimiento_despedida",
+        "saludo",
+        0.53,
+        true
+      ],
+      [
+        "aceptan oxxo?",
+        "check_payment_methods",
+        "fuera_de_alcance",
+        0.93,
+        true
+      ],
+      [
+        "no me deja pagar la suscripcion",
+        "payment_issue",
+        "administrar_suscripcion",
+        0.48,
+        true
+      ],
+      [
+        "me hicieron dos cargos a mi tarjeta",
+        "payment_issue",
+        "complaint",
+        0.27,
+        true
+      ],
+      [
+        "cuando me regresan el dinero",
+        "track_refund",
+        "get_refund",
+        0.81,
+        false
+      ],
+      [
+        "donde califico la app",
+        "review",
+        "ayuda_app",
+        0.74,
+        false
+      ],
+      [
+        "necesito contactarlos por una duda",
+        "contact_customer_service",
+        "complaint",
+        0.19,
+        true
+      ],
+      [
+        "hola, ofrezco servicio de limpieza",
+        "fuera_de_alcance",
+        "saludo",
+        0.34,
+        true
+      ]
+    ]
+  },
+  "ms_por_mensaje": 110.2,
+  "ms_clasico": 2.1,
+  "tabla": [
+    [
+      "Exactitud (prueba)",
+      0.9307,
+      0.9601
+    ],
+    [
+      "F1 macro (prueba)",
+      0.8272,
+      0.9119
+    ],
+    [
+      "AUC macro (prueba)",
+      0.9973,
+      0.9988
+    ],
+    [
+      "F1 intenciones de InfiniStart",
+      0.6523,
+      0.8328
+    ],
+    [
+      "F1 fuera_de_alcance",
+      0.3838,
+      0.701
+    ],
+    [
+      "Chat: intención correcta",
+      0.9,
+      0.9
+    ],
+    [
+      "Chat: % que contesta solo",
+      83.3,
+      81.1
+    ],
+    [
+      "Chat: respuestas automáticas correctas",
+      0.9481,
+      0.9589
+    ],
+    [
+      "Chat: % fuera de tema a una persona",
+      86.7,
+      100.0
+    ],
+    [
+      "Chat: respuestas equivocadas",
+      4,
+      3
+    ],
+    [
+      "Tamaño del modelo (MB)",
+      2.9,
+      435
+    ],
+    [
+      "Milisegundos por mensaje (CPU)",
+      2.1,
+      110.2
+    ],
+    [
+      "Tiempo de entrenamiento (s)",
+      3.7,
+      166.6
+    ]
+  ]
+}

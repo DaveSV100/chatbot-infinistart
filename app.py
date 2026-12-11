@@ -15,6 +15,9 @@ import joblib
 
 from respuestas import responder
 
+from sklearn.linear_model import LogisticRegression
+if "multi_class" in LogisticRegression().get_params():   # compatibilidad con scikit-learn anterior a 1.8
+    LogisticRegression.multi_class = "auto"
 paquete = joblib.load("modelo/modelo_intenciones.joblib")
 CLASICO, UMBRAL_CLASICO = paquete["modelo"], paquete["umbral"]
 
