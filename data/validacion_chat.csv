@@ -1,0 +1,123 @@
+mensaje,intent
+"q es infinistart?",que_es_infinistart
+"oye y la app para que sirve exactamente",que_es_infinistart
+"tengo una tiendita, me sirve su aplicacion?",que_es_infinistart
+"la app lleva el inventario y las ventas?",que_es_infinistart
+"vi su publicacion, de que trata la app",que_es_infinistart
+"funciona para una ferreteria?",que_es_infinistart
+"donde la descargo",descargar_app
+"tengo android, ya esta en play store?",descargar_app
+"me mandas el link para bajar la app",descargar_app
+"busque infinistart en la app store y no me sale",descargar_app
+"funciona en ipad?",descargar_app
+"como le hago para subir mis productos a la app",ayuda_app
+"como registro que un cliente me abono",ayuda_app
+"no encuentro donde ver mis ventas",ayuda_app
+"como mando mi catalogo por whats",ayuda_app
+"como agrego a mi empleado para que use la app",ayuda_app
+"donde cambio el precio de algo",ayuda_app
+"cuanto cuesta",planes_precios
+"precios de la app porfa",planes_precios
+"cuanto cobran al mes",planes_precios
+"que precio tiene el plan pro",planes_precios
+"me pasa info de los planes y precios",planes_precios
+"es gratis?",plan_gratis
+"que trae el plan gratis",plan_gratis
+"cuantos productos puedo meter sin pagar",plan_gratis
+"puedo usarla gratis o tengo que pagar",plan_gratis
+"el gratuito tiene credito y cobranza?",plan_gratis
+"que diferencia hay entre los planes",comparar_planes
+"cual me conviene si tengo 2 tiendas",comparar_planes
+"el estandar tiene punto de venta o solo el pro?",comparar_planes
+"cual plan me recomiendan para empezar a vender en linea",comparar_planes
+"cuanto cobran de comision por venta en linea en cada plan",comparar_planes
+"quiero contratar el pro",contratar_plan
+"como me suscribo",contratar_plan
+"como pago el estandar desde el iphone",contratar_plan
+"me interesa el plan de 299",contratar_plan
+"quiero cambiarme a un plan de paga",contratar_plan
+"como cancelo el plan",administrar_suscripcion
+"me cobraron otra vez el mes, como lo quito",administrar_suscripcion
+"quiero regresar al plan gratis",administrar_suscripcion
+"compre el pro y no me aparece, ya restaure compras",administrar_suscripcion
+"cuando se renueva mi suscripcion",administrar_suscripcion
+"que son los creditos de ia?",creditos_ia
+"como funciona lo de whatsapp con inteligencia artificial",creditos_ia
+"se me acabaron los creditos y ya no contesta",creditos_ia
+"cuanto cuesta recargar creditos",creditos_ia
+"que es el resumen mensual con ia",creditos_ia
+"a que se dedican",servicios
+"hacen apps para empresas?",servicios
+"me pueden hacer un crm",servicios
+"tambien hacen sistemas en la nube?",servicios
+"implementan ia en negocios?",servicios
+"hacen software a la medida para gobierno?",servicios
+"quiero el diagnostico gratuito",diagnostico_gratis
+"me pueden cotizar una app",diagnostico_gratis
+"quiero agendar una cita para platicar de mi proyecto",diagnostico_gratis
+"cuanto me sale un sistema para mi empresa",diagnostico_gratis
+"me gustaria una demo",diagnostico_gratis
+"hola buenas tardes",saludo
+"buenos dias",saludo
+"hola!",saludo
+"que tal buenas noches",saludo
+"hola, una pregunta",saludo
+"gracias!",agradecimiento_despedida
+"ok muchas gracias",agradecimiento_despedida
+"listo gracias, bonito dia",agradecimiento_despedida
+"va, luego les escribo",agradecimiento_despedida
+"perfecto, gracias por la info",agradecimiento_despedida
+"si cancelo me cobran algo extra?",check_cancellation_fee
+"tiene penalizacion cancelar antes de que termine el mes?",check_cancellation_fee
+"donde veo las facturas de mis pagos",check_invoice
+"quiero revisar la factura del mes pasado",check_invoice
+"me pueden facturar la suscripcion",get_invoice
+"ocupo factura a nombre de mi empresa",get_invoice
+"que formas de pago aceptan",check_payment_methods
+"puedo pagar con tarjeta de credito?",check_payment_methods
+"intente pagar y me rechazo la tarjeta",payment_issue
+"me cobraron doble el plan",payment_issue
+"me devuelven el dinero si no me gusta?",check_refund_policy
+"tienen politica de reembolso?",check_refund_policy
+"quiero que me regresen lo que pague",get_refund
+"solicito reembolso del mes",get_refund
+"cuando me cae el reembolso",track_refund
+"ya pedi mi reembolso y no llega",track_refund
+"la app se traba mucho, que mal servicio",complaint
+"nadie me contesta, estoy molesto",complaint
+"quiero dejar una reseña",review
+"excelente app, les dejo mi opinion",review
+"cual es su telefono de soporte",contact_customer_service
+"como los contacto por correo",contact_customer_service
+"quiero hablar con una persona",contact_human_agent
+"pasame con alguien de ventas porfa",contact_human_agent
+"como creo mi cuenta",create_account
+"quiero registrarme",create_account
+"como borro mi cuenta",delete_account
+"eliminen mi usuario y mis datos",delete_account
+"como cambio mi correo de la cuenta",edit_account
+"quiero actualizar mi numero en mi perfil",edit_account
+"olvide mi contraseña",recover_password
+"no me acuerdo de la clave",recover_password
+"no me llega el codigo para registrarme",registration_problems
+"me marca error al crear la cuenta",registration_problems
+"como entro con otra cuenta",switch_account
+"tengo dos cuentas como cambio",switch_account
+"quiero que me manden novedades",newsletter_subscription
+"ya no me manden correos de promociones",newsletter_subscription
+"venden tamales?",fuera_de_alcance
+"jajaja",fuera_de_alcance
+"quien gano el partido ayer",fuera_de_alcance
+"me prestan dinero?",fuera_de_alcance
+"busco trabajo, tienen vacantes de cajero?",fuera_de_alcance
+"cual es la capital de francia",fuera_de_alcance
+"👍",fuera_de_alcance
+"mi hijo esta enfermo",fuera_de_alcance
+"compran muebles usados?",fuera_de_alcance
+"cuanto esta el dolar",fuera_de_alcance
+"van a ir al baile del sabado",fuera_de_alcance
+"reparan pantallas?",fuera_de_alcance
+"venden impresoras?",fuera_de_alcance
+"cuanto cuesta una laptop",fuera_de_alcance
+"me ayudas a escribir una carta",fuera_de_alcance
+"jajaja ok",fuera_de_alcance

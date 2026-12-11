@@ -1,0 +1,11 @@
+# Para correr el notebook en tu computadora y la demo (app.py)
+scikit-learn==1.9.1   # misma versión con la que se guardó el modelo .joblib
+pandas>=2.2
+numpy>=1.26
+matplotlib>=3.8
+joblib>=1.3
+gradio>=5.0           # solo para la demo app.py
+# Solo para comparacion_transformer.ipynb (en Colab ya vienen instalados)
+torch>=2.2
+transformers>=4.40
+emoji>=2.0            # preprocesamiento de RoBERTuito (emojis a texto)

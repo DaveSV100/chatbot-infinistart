@@ -1,0 +1,908 @@
+{
+ "bitext_original": {
+  "filas": 24184,
+  "intenciones": 27,
+  "categorias": 11
+ },
+ "equipo": {
+  "frases_base": 559,
+  "frases_base_v1": 246,
+  "frases_base_propias": 329,
+  "frases_base_fuera": 78,
+  "frases_base_chat_bitext": 152,
+  "ejemplos": 2548,
+  "por_fuente": {
+   "Equipo": 1866,
+   "Equipo (chat)": 682
+  }
+ },
+ "bitext_usado": {
+  "filas": 17016,
+  "intenciones": 19,
+  "categorias": 8
+ },
+ "limpieza": {
+  "ingles": 76,
+  "duplicados": 3334,
+  "conflictos": 0,
+  "faltantes": 0,
+  "con_entidad": 3045,
+  "aumento_productos": 371
+ },
+ "descriptivas": {
+  "n_palabras": {
+   "count": 16525.0,
+   "mean": 8.05,
+   "std": 2.9,
+   "min": 1.0,
+   "25%": 6.0,
+   "50%": 8.0,
+   "75%": 10.0,
+   "max": 112.0
+  },
+  "n_caracteres": {
+   "count": 16525.0,
+   "mean": 48.64,
+   "std": 17.53,
+   "min": 1.0,
+   "25%": 39.0,
+   "50%": 50.0,
+   "75%": 59.0,
+   "max": 671.0
+  }
+ },
+ "antes_outliers": {
+  "filas": 16525,
+  "intenciones": 33,
+  "categorias": 13,
+  "pct_pregunta": 28.3
+ },
+ "eda": {
+  "min_ej": 100,
+  "max_ej": 1194,
+  "intencion_min": "saludo",
+  "pct_flags": {
+   "negacion": 1.4,
+   "cortesia": 6.0,
+   "palabras_clave": 7.2,
+   "abreviaturas": 7.6,
+   "errores": 19.9,
+   "interrogativa": 31.7,
+   "coloquial": 35.2
+  },
+  "corr_max": {
+   "n_palabras": 0.21,
+   "n_caracteres": 0.22,
+   "es_pregunta": 0.06,
+   "tiene_entidad": 0.31,
+   "coloquial": 0.13,
+   "errores": 0.09,
+   "cortesia": 0.05,
+   "negacion": 0.14
+  },
+  "corr_par_max": "('tiene_entidad', 'INVOICE')",
+  "corr_valor_max": 0.31
+ },
+ "outliers": {
+  "eliminados": 6,
+  "max_palabras_antes": 112,
+  "max_palabras_despues": 20
+ },
+ "final": {
+  "filas": 16519,
+  "intenciones": 33,
+  "categorias": 13,
+  "pct_pregunta": 28.3,
+  "por_fuente": {
+   "Bitext": 13600,
+   "Equipo": 1866,
+   "Equipo (chat)": 682,
+   "Bitext (aumento)": 371
+  }
+ },
+ "division": {
+  "train": 11563,
+  "val": 2473,
+  "test": 2483
+ },
+ "modelos": [
+  {
+   "modelo": "Regresión logística",
+   "f1_val_inicial": 0.8173639816442537,
+   "acc_val_inicial": 0.9308532147189649,
+   "mejores_hiperparametros": {
+    "clf__C": 5
+   },
+   "f1_cv_media": 0.7932006440240488,
+   "f1_cv_std": 0.020114039956851203,
+   "acc_val": 0.9353012535382127,
+   "precision_val": 0.8173986827527838,
+   "recall_val": 0.8346365989937903,
+   "f1_val": 0.8224189423096401,
+   "seg_entrenamiento": 3.7,
+   "seg_busqueda": 41.9,
+   "grid": {
+    "clf__C": [
+     1,
+     5,
+     10,
+     30
+    ]
+   },
+   "grid_scores": [
+    0.7929,
+    0.7932,
+    0.7916,
+    0.7891
+   ]
+  },
+  {
+   "modelo": "SVM lineal",
+   "f1_val_inicial": 0.7940826854451126,
+   "acc_val_inicial": 0.9260008087343308,
+   "mejores_hiperparametros": {
+    "clf__C": 0.1
+   },
+   "f1_cv_media": 0.7852607906612288,
+   "f1_cv_std": 0.016920090373034637,
+   "acc_val": 0.9260008087343308,
+   "precision_val": 0.805934308803181,
+   "recall_val": 0.8160444533427781,
+   "f1_val": 0.8021699502455211,
+   "seg_entrenamiento": 1.9,
+   "seg_busqueda": 21.8,
+   "grid": {
+    "clf__C": [
+     0.1,
+     0.3,
+     1,
+     3
+    ]
+   },
+   "grid_scores": [
+    0.7853,
+    0.7815,
+    0.7738,
+    0.7719
+   ]
+  },
+  {
+   "modelo": "Naive Bayes (Complement)",
+   "f1_val_inicial": 0.7427296699044614,
+   "acc_val_inicial": 0.9041649818034776,
+   "mejores_hiperparametros": {
+    "clf__alpha": 1.0
+   },
+   "f1_cv_media": 0.7112885532806886,
+   "f1_cv_std": 0.02405625018753395,
+   "acc_val": 0.9041649818034776,
+   "precision_val": 0.757366787172719,
+   "recall_val": 0.7437534956555539,
+   "f1_val": 0.7427296699044614,
+   "seg_entrenamiento": 0.9,
+   "seg_busqueda": 14.8,
+   "grid": {
+    "clf__alpha": [
+     0.01,
+     0.05,
+     0.1,
+     0.3,
+     1.0
+    ]
+   },
+   "grid_scores": [
+    0.6955,
+    0.7028,
+    0.7041,
+    0.7095,
+    0.7113
+   ]
+  }
+ ],
+ "ganador": "Regresión logística",
+ "test": {
+  "accuracy": 0.9307,
+  "precision_macro": 0.8382,
+  "recall_macro": 0.8322,
+  "f1_macro": 0.8272,
+  "auc_macro": 0.9973,
+  "auc_micro": 0.9987,
+  "n": 2483,
+  "peores_f1": [
+   [
+    "fuera_de_alcance",
+    0.384
+   ],
+   [
+    "administrar_suscripcion",
+    0.438
+   ],
+   [
+    "planes_precios",
+    0.457
+   ],
+   [
+    "saludo",
+    0.526
+   ],
+   [
+    "diagnostico_gratis",
+    0.533
+   ],
+   [
+    "plan_gratis",
+    0.583
+   ]
+  ],
+  "f1_propias": 0.6523,
+  "f1_fuera_de_alcance": 0.3838
+ },
+ "errores": {
+  "total": 172,
+  "pares": [
+   {
+    "real": "fuera_de_alcance",
+    "pred": "saludo",
+    "n": 11,
+    "ejemplo": "buenas quién va a ganar las elecciones",
+    "conf": 0.17
+   },
+   {
+    "real": "ayuda_app",
+    "pred": "fuera_de_alcance",
+    "n": 9,
+    "ejemplo": "como conecto la impresora",
+    "conf": 0.41
+   },
+   {
+    "real": "registration_problems",
+    "pred": "create_account",
+    "n": 7,
+    "ejemplo": "Tengo una pregunta sobre la apertura de perfiles de usuarios",
+    "conf": 0.46
+   },
+   {
+    "real": "administrar_suscripcion",
+    "pred": "check_cancellation_fee",
+    "n": 6,
+    "ejemplo": "buenas hasta cuándo tengo que cancelar para que no me cobren",
+    "conf": 0.29
+   },
+   {
+    "real": "check_refund_policy",
+    "pred": "get_refund",
+    "n": 6,
+    "ejemplo": "¿Tengo derecho a un reembolso?",
+    "conf": 0.51
+   },
+   {
+    "real": "descargar_app",
+    "pred": "que_es_infinistart",
+    "n": 6,
+    "ejemplo": "buenas tardes la app es para tablet también",
+    "conf": 0.51
+   }
+  ],
+  "conf_media_errores": 0.494,
+  "conf_media_aciertos": 0.94
+ },
+ "cv_final": {
+  "acc_media": 0.9299,
+  "acc_std": 0.0018,
+  "f1_media": 0.8043,
+  "f1_std": 0.0126,
+  "f1_pliegues": [
+   0.7842,
+   0.8182,
+   0.8172,
+   0.7986,
+   0.8036
+  ]
+ },
+ "umbral": {
+  "valor": 0.45,
+  "validacion": {
+   "n": 122,
+   "n_dentro": 106,
+   "n_fuera": 16,
+   "umbral": 0.45,
+   "acc_intencion_dentro": 0.8585,
+   "decisiones_correctas": 0.8279,
+   "pct_dentro_respondidos": 79.2,
+   "acc_respondidos": 0.907,
+   "pct_fuera_a_asesor": 87.5,
+   "respuestas_incorrectas": 8,
+   "asesor_innecesario": 13,
+   "costo": 29
+  },
+  "curva": [
+   {
+    "u": 0.1,
+    "costo": 34,
+    "decisiones": 0.8607,
+    "acc_respondidos": 0.8426,
+    "respondidos": 100.0,
+    "fuera_asesor": 87.5
+   },
+   {
+    "u": 0.15,
+    "costo": 35,
+    "decisiones": 0.8525,
+    "acc_respondidos": 0.8411,
+    "respondidos": 99.1,
+    "fuera_asesor": 87.5
+   },
+   {
+    "u": 0.2,
+    "costo": 33,
+    "decisiones": 0.8607,
+    "acc_respondidos": 0.8491,
+    "respondidos": 98.1,
+    "fuera_asesor": 87.5
+   },
+   {
+    "u": 0.25,
+    "costo": 32,
+    "decisiones": 0.8607,
+    "acc_respondidos": 0.8558,
+    "respondidos": 96.2,
+    "fuera_asesor": 87.5
+   },
+   {
+    "u": 0.3,
+    "costo": 29,
+    "decisiones": 0.8689,
+    "acc_respondidos": 0.8713,
+    "respondidos": 93.4,
+    "fuera_asesor": 87.5
+   },
+   {
+    "u": 0.35,
+    "costo": 30,
+    "decisiones": 0.8525,
+    "acc_respondidos": 0.8763,
+    "respondidos": 89.6,
+    "fuera_asesor": 87.5
+   },
+   {
+    "u": 0.4,
+    "costo": 32,
+    "decisiones": 0.8197,
+    "acc_respondidos": 0.8876,
+    "respondidos": 82.1,
+    "fuera_asesor": 87.5
+   },
+   {
+    "u": 0.45,
+    "costo": 29,
+    "decisiones": 0.8279,
+    "acc_respondidos": 0.907,
+    "respondidos": 79.2,
+    "fuera_asesor": 87.5
+   },
+   {
+    "u": 0.5,
+    "costo": 33,
+    "decisiones": 0.7951,
+    "acc_respondidos": 0.9024,
+    "respondidos": 75.5,
+    "fuera_asesor": 87.5
+   },
+   {
+    "u": 0.55,
+    "costo": 34,
+    "decisiones": 0.7869,
+    "acc_respondidos": 0.9012,
+    "respondidos": 74.5,
+    "fuera_asesor": 87.5
+   },
+   {
+    "u": 0.6,
+    "costo": 36,
+    "decisiones": 0.7623,
+    "acc_respondidos": 0.9079,
+    "respondidos": 69.8,
+    "fuera_asesor": 87.5
+   },
+   {
+    "u": 0.65,
+    "costo": 36,
+    "decisiones": 0.7541,
+    "acc_respondidos": 0.9178,
+    "respondidos": 67.0,
+    "fuera_asesor": 87.5
+   },
+   {
+    "u": 0.7,
+    "costo": 36,
+    "decisiones": 0.7459,
+    "acc_respondidos": 0.9286,
+    "respondidos": 65.1,
+    "fuera_asesor": 93.8
+   },
+   {
+    "u": 0.75,
+    "costo": 37,
+    "decisiones": 0.7377,
+    "acc_respondidos": 0.9275,
+    "respondidos": 64.2,
+    "fuera_asesor": 93.8
+   },
+   {
+    "u": 0.8,
+    "costo": 42,
+    "decisiones": 0.6967,
+    "acc_respondidos": 0.9219,
+    "respondidos": 59.4,
+    "fuera_asesor": 93.8
+   },
+   {
+    "u": 0.85,
+    "costo": 43,
+    "decisiones": 0.6557,
+    "acc_respondidos": 0.9804,
+    "respondidos": 48.1,
+    "fuera_asesor": 100.0
+   },
+   {
+    "u": 0.9,
+    "costo": 48,
+    "decisiones": 0.6148,
+    "acc_respondidos": 0.9783,
+    "respondidos": 43.4,
+    "fuera_asesor": 100.0
+   }
+  ]
+ },
+ "chat": {
+  "n": 105,
+  "n_dentro": 90,
+  "n_fuera": 15,
+  "umbral": 0.45,
+  "acc_intencion_dentro": 0.9,
+  "decisiones_correctas": 0.8857,
+  "pct_dentro_respondidos": 83.3,
+  "acc_respondidos": 0.9481,
+  "pct_fuera_a_asesor": 86.7,
+  "respuestas_incorrectas": 4,
+  "asesor_innecesario": 8,
+  "costo": 16,
+  "acc_propias": 0.9038,
+  "fallos": [
+   [
+    "como imprimo el ticket de venta",
+    "ayuda_app",
+    "que_es_infinistart",
+    0.18,
+    true
+   ],
+   [
+    "hasta cuando puedo cancelar para que no me cobren el siguiente mes",
+    "administrar_suscripcion",
+    "check_cancellation_fee",
+    0.25,
+    true
+   ],
+   [
+    "el plan pro trae creditos incluidos?",
+    "creditos_ia",
+    "comparar_planes",
+    0.29,
+    true
+   ],
+   [
+    "cuanto cobran por hacer un sistema",
+    "diagnostico_gratis",
+    "planes_precios",
+    0.42,
+    true
+   ],
+   [
+    "muchas gracias, que tenga buen dia",
+    "agradecimiento_despedida",
+    "saludo",
+    0.53,
+    false
+   ],
+   [
+    "no me deja pagar la suscripcion",
+    "payment_issue",
+    "contratar_plan",
+    0.22,
+    true
+   ],
+   [
+    "cuando me regresan el dinero",
+    "track_refund",
+    "check_refund_policy",
+    0.51,
+    false
+   ],
+   [
+    "donde califico la app",
+    "review",
+    "descargar_app",
+    0.22,
+    true
+   ],
+   [
+    "darme de baja de la app",
+    "delete_account",
+    "descargar_app",
+    0.27,
+    true
+   ],
+   [
+    "a que hora juega el america",
+    "fuera_de_alcance",
+    "contact_customer_service",
+    0.31,
+    true
+   ],
+   [
+    "cuanto cuesta un bulto de cemento",
+    "fuera_de_alcance",
+    "planes_precios",
+    0.91,
+    false
+   ],
+   [
+    "hola, ofrezco servicio de limpieza",
+    "fuera_de_alcance",
+    "saludo",
+    0.53,
+    false
+   ]
+  ]
+ },
+ "v1_validacion": {
+  "n": 122,
+  "n_dentro": 106,
+  "n_fuera": 16,
+  "umbral": 0.25,
+  "acc_intencion_dentro": 0.6792,
+  "decisiones_correctas": 0.7131,
+  "pct_dentro_respondidos": 93.4,
+  "acc_respondidos": 0.6729,
+  "pct_fuera_a_asesor": 50.0,
+  "respuestas_incorrectas": 35,
+  "asesor_innecesario": 0,
+  "costo": 70,
+  "fallos": [
+   [
+    "donde la descargo",
+    "descargar_app",
+    "get_invoice"
+   ],
+   [
+    "funciona en ipad?",
+    "descargar_app",
+    "que_es_infinistart"
+   ],
+   [
+    "que precio tiene el plan pro",
+    "planes_precios",
+    "comparar_planes"
+   ],
+   [
+    "cuanto cobran de comision por venta en linea en cada plan",
+    "comparar_planes",
+    "planes_precios"
+   ],
+   [
+    "como me suscribo",
+    "contratar_plan",
+    "ayuda_app"
+   ],
+   [
+    "me cobraron otra vez el mes, como lo quito",
+    "administrar_suscripcion",
+    "ayuda_app"
+   ],
+   [
+    "como funciona lo de whatsapp con inteligencia artificial",
+    "creditos_ia",
+    "servicios"
+   ],
+   [
+    "cuanto cuesta recargar creditos",
+    "creditos_ia",
+    "planes_precios"
+   ],
+   [
+    "me pueden cotizar una app",
+    "diagnostico_gratis",
+    "servicios"
+   ],
+   [
+    "cuanto me sale un sistema para mi empresa",
+    "diagnostico_gratis",
+    "servicios"
+   ],
+   [
+    "si cancelo me cobran algo extra?",
+    "check_cancellation_fee",
+    "plan_gratis"
+   ],
+   [
+    "me pueden facturar la suscripcion",
+    "get_invoice",
+    "servicios"
+   ],
+   [
+    "ocupo factura a nombre de mi empresa",
+    "get_invoice",
+    "check_invoice"
+   ],
+   [
+    "puedo pagar con tarjeta de credito?",
+    "check_payment_methods",
+    "ayuda_app"
+   ],
+   [
+    "intente pagar y me rechazo la tarjeta",
+    "payment_issue",
+    "ayuda_app"
+   ],
+   [
+    "me cobraron doble el plan",
+    "payment_issue",
+    "administrar_suscripcion"
+   ],
+   [
+    "me devuelven el dinero si no me gusta?",
+    "check_refund_policy",
+    "get_refund"
+   ],
+   [
+    "quiero que me regresen lo que pague",
+    "get_refund",
+    "diagnostico_gratis"
+   ],
+   [
+    "cuando me cae el reembolso",
+    "track_refund",
+    "get_refund"
+   ],
+   [
+    "ya pedi mi reembolso y no llega",
+    "track_refund",
+    "get_refund"
+   ],
+   [
+    "la app se traba mucho, que mal servicio",
+    "complaint",
+    "que_es_infinistart"
+   ],
+   [
+    "nadie me contesta, estoy molesto",
+    "complaint",
+    "creditos_ia"
+   ],
+   [
+    "excelente app, les dejo mi opinion",
+    "review",
+    "agradecimiento_despedida"
+   ],
+   [
+    "como los contacto por correo",
+    "contact_customer_service",
+    "get_invoice"
+   ],
+   [
+    "como creo mi cuenta",
+    "create_account",
+    "ayuda_app"
+   ],
+   [
+    "quiero registrarme",
+    "create_account",
+    "registration_problems"
+   ],
+   [
+    "eliminen mi usuario y mis datos",
+    "delete_account",
+    "edit_account"
+   ],
+   [
+    "como cambio mi correo de la cuenta",
+    "edit_account",
+    "switch_account"
+   ],
+   [
+    "no me acuerdo de la clave",
+    "recover_password",
+    "agradecimiento_despedida"
+   ],
+   [
+    "me marca error al crear la cuenta",
+    "registration_problems",
+    "create_account"
+   ],
+   [
+    "como entro con otra cuenta",
+    "switch_account",
+    "create_account"
+   ],
+   [
+    "tengo dos cuentas como cambio",
+    "switch_account",
+    "ayuda_app"
+   ],
+   [
+    "quiero que me manden novedades",
+    "newsletter_subscription",
+    "diagnostico_gratis"
+   ],
+   [
+    "ya no me manden correos de promociones",
+    "newsletter_subscription",
+    "servicios"
+   ],
+   [
+    "venden tamales?",
+    "fuera_de_alcance",
+    "que_es_infinistart"
+   ],
+   [
+    "jajaja",
+    "fuera_de_alcance",
+    "servicios"
+   ],
+   [
+    "quien gano el partido ayer",
+    "fuera_de_alcance",
+    "switch_account"
+   ],
+   [
+    "me prestan dinero?",
+    "fuera_de_alcance",
+    "get_refund"
+   ],
+   [
+    "busco trabajo, tienen vacantes de cajero?",
+    "fuera_de_alcance",
+    "descargar_app"
+   ],
+   [
+    "cual es la capital de francia",
+    "fuera_de_alcance",
+    "planes_precios"
+   ],
+   [
+    "👍",
+    "fuera_de_alcance",
+    "agradecimiento_despedida"
+   ],
+   [
+    "mi hijo esta enfermo",
+    "fuera_de_alcance",
+    "descargar_app"
+   ],
+   [
+    "compran muebles usados?",
+    "fuera_de_alcance",
+    "agradecimiento_despedida"
+   ],
+   [
+    "cuanto esta el dolar",
+    "fuera_de_alcance",
+    "planes_precios"
+   ],
+   [
+    "van a ir al baile del sabado",
+    "fuera_de_alcance",
+    "contact_customer_service"
+   ],
+   [
+    "reparan pantallas?",
+    "fuera_de_alcance",
+    "servicios"
+   ],
+   [
+    "venden impresoras?",
+    "fuera_de_alcance",
+    "que_es_infinistart"
+   ],
+   [
+    "cuanto cuesta una laptop",
+    "fuera_de_alcance",
+    "planes_precios"
+   ],
+   [
+    "me ayudas a escribir una carta",
+    "fuera_de_alcance",
+    "review"
+   ],
+   [
+    "jajaja ok",
+    "fuera_de_alcance",
+    "agradecimiento_despedida"
+   ]
+  ]
+ },
+ "comparacion_v1": {
+  "v1": {
+   "n": 105,
+   "n_dentro": 90,
+   "n_fuera": 15,
+   "umbral": 0.25,
+   "acc_intencion_dentro": 0.7222,
+   "decisiones_correctas": 0.7619,
+   "pct_dentro_respondidos": 93.3,
+   "acc_respondidos": 0.7222,
+   "pct_fuera_a_asesor": 60.0,
+   "respuestas_incorrectas": 25,
+   "asesor_innecesario": 0,
+   "costo": 50,
+   "filas_entrenamiento": 10289
+  },
+  "v2": {
+   "n": 105,
+   "n_dentro": 90,
+   "n_fuera": 15,
+   "umbral": 0.45,
+   "acc_intencion_dentro": 0.9,
+   "decisiones_correctas": 0.8857,
+   "pct_dentro_respondidos": 83.3,
+   "acc_respondidos": 0.9481,
+   "pct_fuera_a_asesor": 86.7,
+   "respuestas_incorrectas": 4,
+   "asesor_innecesario": 8,
+   "costo": 16,
+   "acc_propias": 0.9038,
+   "filas_entrenamiento": 11563
+  }
+ },
+ "demo": [
+  {
+   "mensaje": "hola buenas tardes",
+   "intencion": "saludo",
+   "confianza": 0.974174689818017,
+   "respuesta": "¡Hola! Soy el asistente de InfiniStart 🤖. Puedo contarte sobre la app, los planes y precios, nuestros servicios o el diagnóstico gratuito. ¿En qué te ayudo?",
+   "a_asesor": false
+  },
+  {
+   "mensaje": "cuanto cuesta la app?",
+   "intencion": "planes_precios",
+   "confianza": 0.9704233123745797,
+   "respuesta": "Tenemos 3 planes mensuales:\n• Gratis ($0): 1 negocio, hasta 10 productos, 1 usuario, catálogo con botón de WhatsApp y ventas, crédito y cobranza.\n• Estándar ($299/mes): 1 negocio, hasta 100 productos, 2 usuarios con roles, pagos en línea con tarjeta, OXXO y meses sin intereses (2% por venta en línea), WhatsApp con IA (paquetes de créditos) y resumen mensual con IA.\n• Pro ($499/mes, recomendado): hasta 2 negocios, hasta 2,000 productos y 5 usuarios por negocio, pagos en línea (1% por venta en línea), $100 MXN de créditos de IA al mes, punto de venta con impresora y cajón y resumen mensual con IA.\nPuedes empezar gratis y cambiar de plan cuando quieras.",
+   "a_asesor": false
+  },
+  {
+   "mensaje": "que trae el plan gratis",
+   "intencion": "plan_gratis",
+   "confianza": 0.8284624533851461,
+   "respuesta": "Sí, el plan Gratis cuesta $0 e incluye 1 negocio, hasta 10 productos, 1 usuario, catálogo con botón de WhatsApp y ventas, crédito y cobranza. Puedes cambiar a un plan de pago cuando quieras.",
+   "a_asesor": false
+  },
+  {
+   "mensaje": "cual me conviene, estandar o pro?",
+   "intencion": "comparar_planes",
+   "confianza": 0.9374212860643197,
+   "respuesta": "Estándar ($299/mes) es para 1 negocio con hasta 100 productos y 2 usuarios; cobra 2% por venta en línea. Pro ($499/mes) es para hasta 2 negocios con 2,000 productos y 5 usuarios cada uno, cobra 1% por venta en línea, incluye $100 MXN de créditos de IA al mes y punto de venta con impresora y cajón. ¿Cuántos negocios, productos y usuarios tienes? Así te recomiendo uno.",
+   "a_asesor": false
+  },
+  {
+   "mensaje": "hacen apps para empresas?",
+   "intencion": "servicios",
+   "confianza": 0.8996252895722207,
+   "respuesta": "Además de la app, en InfiniStart desarrollamos e implementamos software para tiendas, pymes, corporativos y gobierno: inteligencia artificial, apps móviles, CRM, sistemas en la nube, punto de venta y servicios de TI. Conoce más en infinistart.com.",
+   "a_asesor": false
+  },
+  {
+   "mensaje": "olvide mi contraseña",
+   "intencion": "recover_password",
+   "confianza": 0.9730836983757105,
+   "respuesta": "En la pantalla de inicio de sesión toca ¿Olvidaste tu contraseña? y sigue las instrucciones de tu correo.",
+   "a_asesor": false
+  },
+  {
+   "mensaje": "venden tamales?",
+   "intencion": "fuera_de_alcance",
+   "confianza": 0.8634064602211736,
+   "respuesta": "Te comunico con una persona de nuestro equipo para ayudarte mejor. En un momento te contestan. 🙌",
+   "a_asesor": true
+  }
+ ]
+}

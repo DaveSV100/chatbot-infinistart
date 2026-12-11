@@ -1,0 +1,106 @@
+mensaje,intent
+"de que se trata su aplicacion?",que_es_infinistart
+"sirve para llevar las cuentas de mi abarrotes?",que_es_infinistart
+"me explicas que hace infinistart porfa",que_es_infinistart
+"la app sirve para vender por internet?",que_es_infinistart
+"como descargo infinistart",descargar_app
+"hay app para android o solo iphone?",descargar_app
+"en que tienda de apps la encuentro",descargar_app
+"no me sale en google play",descargar_app
+"como registro una venta a credito en la app",ayuda_app
+"donde agrego mis productos con foto",ayuda_app
+"como veo cuanto me deben mis clientes",ayuda_app
+"como imprimo el ticket de venta",ayuda_app
+"cuanto vale la suscripcion",planes_precios
+"que planes tienen y cuanto cuestan",planes_precios
+"precio del estandar?",planes_precios
+"cuanto pagaria al mes",planes_precios
+"la version gratis que incluye",plan_gratis
+"me cobran por usar la app o es gratis",plan_gratis
+"cuantos usuarios tiene el plan gratis",plan_gratis
+"puedo seguir gratis sin limite de tiempo?",plan_gratis
+"cual plan es mejor para mi negocio",comparar_planes
+"que tiene de mas el pro",comparar_planes
+"necesito 4 usuarios, cual plan",comparar_planes
+"en cual plan puedo usar impresora de tickets",comparar_planes
+"como contrato el estandar",contratar_plan
+"quiero pagar el plan pro ya",contratar_plan
+"me interesa suscribirme, como le hago",contratar_plan
+"como subo mi plan desde la app",contratar_plan
+"como quito la renovacion automatica",administrar_suscripcion
+"quiero darme de baja del plan pro",administrar_suscripcion
+"cambie de iphone y no veo mi suscripcion",administrar_suscripcion
+"hasta cuando puedo cancelar para que no me cobren el siguiente mes",administrar_suscripcion
+"para que sirven los creditos de ia",creditos_ia
+"cuando salen los paquetes de creditos",creditos_ia
+"la ia ya no responde mis whats",creditos_ia
+"el plan pro trae creditos incluidos?",creditos_ia
+"que servicios dan",servicios
+"desarrollan aplicaciones moviles?",servicios
+"hacen implementacion de sistemas en la nube para empresas?",servicios
+"pueden poner inteligencia artificial en mi negocio",servicios
+"me interesa el diagnostico sin costo",diagnostico_gratis
+"cuanto cobran por hacer un sistema",diagnostico_gratis
+"pueden agendarme una reunion",diagnostico_gratis
+"quiero una cotizacion para mi empresa",diagnostico_gratis
+"holi buenas noches",saludo
+"buen dia!",saludo
+"hola que tal",saludo
+"buenas tardes, hola",saludo
+"okis, gracias joven",agradecimiento_despedida
+"muchas gracias, que tenga buen dia",agradecimiento_despedida
+"gracias, nos vemos",agradecimiento_despedida
+"listo, gracias por todo",agradecimiento_despedida
+"cancelar cuesta?",check_cancellation_fee
+"si me salgo antes hay multa?",check_cancellation_fee
+"en donde consulto mis facturas",check_invoice
+"quiero ver las facturas de mis pagos",check_invoice
+"me hacen factura del plan?",get_invoice
+"como solicito una factura",get_invoice
+"aceptan oxxo?",check_payment_methods
+"cuales son las formas de pago",check_payment_methods
+"no me deja pagar la suscripcion",payment_issue
+"me hicieron dos cargos a mi tarjeta",payment_issue
+"tienen reembolsos?",check_refund_policy
+"si la app no me sirve me devuelven el dinero?",check_refund_policy
+"quiero que me devuelvan mi dinero",get_refund
+"como pido mi reembolso",get_refund
+"cuando me regresan el dinero",track_refund
+"como va mi reembolso",track_refund
+"estoy muy inconforme con la app",complaint
+"nadie me ha ayudado, pesimo servicio",complaint
+"donde califico la app",review
+"quiero dejar un comentario positivo",review
+"cual es el numero de atencion a clientes",contact_customer_service
+"necesito contactarlos por una duda",contact_customer_service
+"quiero hablar con un asesor",contact_human_agent
+"me pasa con una persona por favor",contact_human_agent
+"quiero hacer una cuenta",create_account
+"crear usuario nuevo",create_account
+"quiero que eliminen mi cuenta",delete_account
+"darme de baja de la app",delete_account
+"como corrijo mis datos en la cuenta",edit_account
+"actualizar mi nombre en la app",edit_account
+"no puedo entrar, olvide la contraseña",recover_password
+"quiero restablecer mi clave",recover_password
+"no me llega el sms para registrarme",registration_problems
+"tengo problemas con el registro",registration_problems
+"como paso a mi otra cuenta",switch_account
+"quiero cambiar de usuario en la app",switch_account
+"quiero recibir sus novedades por correo",newsletter_subscription
+"ya no quiero recibir su boletin",newsletter_subscription
+"venden tacos?",fuera_de_alcance
+"jaja que chistoso",fuera_de_alcance
+"a que hora juega el america",fuera_de_alcance
+"me prestas tu carro",fuera_de_alcance
+"cuanto cuesta un bulto de cemento",fuera_de_alcance
+"necesito una receta de enchiladas",fuera_de_alcance
+"😅",fuera_de_alcance
+"donde queda la presidencia municipal",fuera_de_alcance
+"buscan empleados?",fuera_de_alcance
+"te gusta el futbol?",fuera_de_alcance
+"cuando es el dia de muertos",fuera_de_alcance
+"venden medicinas?",fuera_de_alcance
+"hola, ofrezco servicio de limpieza",fuera_de_alcance
+"quien es el gobernador",fuera_de_alcance
+"venden tablets?",fuera_de_alcance
